@@ -26,13 +26,13 @@ I build systems, break limits, and ship daily. Currently building **deadcode-map
 
 ## GitHub Analytics
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashudhanda&show_icons=true&theme=default&hide_border=true&bg_color=fafafa&title_color=111827&icon_color=0284c7&text_color=334155&count_private=true" height="190" alt="GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ashudhanda&theme=default" height="200" alt="GitHub stats">
   <img src="https://streak-stats.demolab.com?user=ashudhanda&theme=default&hide_border=true&background=fafafa&ring=0284c7&fire=0284c7&currStreakNum=111827&sideNums=334155&currStreakLabel=334155&sideLabels=334155&dates=59636e" height="190" alt="Streak">
 </div>
-<div align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashudhanda&layout=compact&theme=default&hide_border=true&bg_color=fafafa&title_color=111827&text_color=334155&langs_count=8" height="190" alt="Top languages"></div>
+<div align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ashudhanda&theme=default" height="190" alt="Top languages"></div>
 
-## Activity
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=ashudhanda&theme=github-light&bg_color=fafafa&color=334155&line=0284c7&point=0f172a&area=true&hide_border=true" width="100%" alt="Activity graph"></div>
+## When I Code
+<div align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ashudhanda&theme=default&utcOffset=5.5" width="100%" alt="When I code"></div>
 
 ## Contribution Snake
 <div align="center"><img src="https://raw.githubusercontent.com/ashudhanda/ashudhanda/output/github-snake.svg" width="100%" alt="Contribution snake"></div>
